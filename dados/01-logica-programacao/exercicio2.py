@@ -127,7 +127,9 @@ while True:
                 "status": "Disponível"
             }
             biblioteca[new["titulo"]] = new
-            print(biblioteca)
+            # print(f"Novo livro '{new['titulo']}' adicionado à biblioteca.")
+            # imprimir biblioteca com titulos um abaixo do outro
+            print(*biblioteca.keys(), sep="\n")
 
         case "4":
             print(f'Titulos disponíveis: {list(biblioteca.keys())}')
